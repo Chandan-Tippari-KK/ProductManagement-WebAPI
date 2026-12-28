@@ -1,0 +1,39 @@
+﻿# Build output
+[Bb]in/
+[Oo]bj/
+TestResults/
+coverage/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Secrets and private configuration
+secrets.json
+**/secrets.json
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.key
+*.pem
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.cache
